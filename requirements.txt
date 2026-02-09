@@ -1,0 +1,2 @@
+# Requires: eternal-latency
+# (Not available on PyPI)
